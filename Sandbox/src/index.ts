@@ -90,15 +90,15 @@ function monAutreFonction(this: HTMLButtonElement) {
 }
 
 // print: paramètre optionnel DONC non obligatoire
-function addition(a: number, b: number, print?: boolean) {
-    if (print) {
-        console.log(a + b);
-    }
-    return a + b;
-}
+// function addition(a: number, b: number, print?: boolean) {
+//     if (print) {
+//         console.log(a + b);
+//     }
+//     return a + b;
+// }
 
-addition(5, 5);
-addition(6, 6, true);
+// addition(5, 5);
+// addition(6, 6, true);
 
 // attention, l'optionnalité est différente à l'utilisation q'un paramètre undefined. le paramètre undefined devra être mentionné.
 function addition2(a: number, b: number, print: boolean | undefined) {
@@ -201,3 +201,6 @@ let role = "Admin" as const;
 let role1: Role = "Utilisateur";
 
 role1 = role;
+
+// role1 = "Moderateur"; // erreur de type car "Moderateur" n'est pas dans le type Role
+// grace au as const, on peut assigner role à role1, on passe le type du role à une valeur précise et plus string
