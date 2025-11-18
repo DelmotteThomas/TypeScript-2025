@@ -20,7 +20,24 @@
  * PORT=3000
  * HOST=localhost
  * NODE_ENV=development
+ * OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
  * ```
  * 
  * Assurez-vous que si une variable requise est manquante, une erreur descriptive est levée.
+ * 
+ * class CongifLoader {
+ *  loadEnv(): void {
+ *    // Lire et parser le fichier .env
+ *  }
+ *  *    // Renverra la valeur d'une variable d'environnement 
+    * get(){
+    * }
+    * 
+ * }
+ * 
+ * const cl = new ConfigLoader();
+ * cl.grt("PORT") // number
+ * cl.get("HOST") // string
+ * cl.get("NODE_ENV") // 'development' | 'production' | 'test'
+ * 
 */
